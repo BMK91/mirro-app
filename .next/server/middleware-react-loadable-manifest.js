@@ -1,1 +1,1 @@
-self.__REACT_LOADABLE_MANIFEST='{"app/board/[boardId]/page.tsx -> @/components/Canvas/InfiniteCanvas":{"id":6530,"files":["static/chunks/192.023a1f08f2ed26d9.js","static/chunks/530.bdb4d192e86e0ca8.js"]}}';
+self.__REACT_LOADABLE_MANIFEST='{"app/board/[boardId]/page.tsx -> @/components/Canvas/InfiniteCanvas":{"id":6530,"files":["static/chunks/192.023a1f08f2ed26d9.js","static/chunks/530.c00242edc110b0cf.js"]}}';
